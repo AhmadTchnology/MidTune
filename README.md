@@ -64,34 +64,12 @@ MidTune is a supercharged fork of [InnerTune](https://github.com/z-huang/InnerTu
 
 </details>
 
-## Building & Contributing
-
-We are looking for contributors, translators, and maintainers! If you would like to help out, or just wish to build the
-app yourself, please see the [building and contribution notes](./CONTRIBUTING.md).
-
-### Submitting Translations
-
-We use Weblate to translate MidTune. For more details or to submit translations, visit our [Weblate page](https://hosted.weblate.org/projects/outertune/).
-
-<a href="https://hosted.weblate.org/projects/outertune/">
-<img src="https://hosted.weblate.org/widget/outertune/multi-auto.svg" alt="Translation status" />
-</a>
-
-Thank you very much for helping to make MidTune accessible to many people worldwide.
-
-## Support us
-
-If you like MidTune, you're welcome to send a donation. Donations will support the development,
-including bug fixes and new features.
-
-<a href="https://paypal.me/DD3Boh"><img src="./assets/paypal.png" alt="PayPal" height="60" ></a>
-
 ## Help & Support
 
-For bug reports and/or feature requests, please create a [GitHub issue](https://github.com/OuterTune/OuterTune/issues).
-If you have want help with the app, check out the [Discussion Forum](https://github.com/OuterTune/OuterTune/discussions).
+For bug reports and/or feature requests, please create a [GitHub issue](https://github.com/AhmadTchnology/MidTune/issues).
+If you have want help with the app, check out the [Discussion Forum](https://github.com/AhmadTchnology/MidTune/discussions).
 
-For all other inquiries NOT related to the app, you can contact us at outertune@protonmail.com. **This is NOT a support email!**
+For all other inquiries NOT related to the app, you can contact us at ahmadalkirsan@gmail.com. **This is NOT a support email!**
 
 ## Attribution
 
